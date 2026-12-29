@@ -28,12 +28,12 @@ Guardian — приложение для Windows, предназначенное
 ## Установка
 
 <p align="center">
-  <a href="https://github.com/ThicSeraphim/Guardian-Beta/releases">
+  <a href="https://github.com/ThicSeraphim/Guardian-Beta/releases/download/v0.1.0-beta.1/Guardian-Setup-v0.1.0-beta.1-x64.exe">
     <img src="https://img.shields.io/badge/Скачать-Guardian%20для%20Windows-398563?style=for-the-badge&logo=windows" alt="Скачать Guardian для Windows">
   </a>
 </p>
 
-**Windows 10 / 11 x64** · Microsoft Edge WebView2 Runtime · требуется подтверждение UAC для установки службы.
+**Windows 10 / 11 x64** · 4,57 МБ · Microsoft Edge WebView2 Runtime · требуется подтверждение UAC для установки службы. [Все файлы релиза и SHA256](https://github.com/ThicSeraphim/Guardian-Beta/releases/tag/v0.1.0-beta.1).
 
 1. В разделе «Релизы» скачай `Guardian-Setup-v0.1.0-beta.1-x64.exe`.
 2. Открой установщик, выбери папку и при необходимости ярлык на рабочем столе.
