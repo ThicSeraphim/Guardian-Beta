@@ -3,6 +3,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/ThicSeraphim/Guardian-Beta/releases/download/v0.1.0-beta.1/Guardian-Setup-v0.1.0-beta.1-x64.exe">
+    <img src="https://img.shields.io/badge/Скачать-Guardian%20для%20Windows-398563?style=for-the-badge&logo=windows" alt="Скачать Guardian для Windows (EXE, 4,57 МБ)">
+  </a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Windows-x64-343746?style=flat-square" alt="Windows x64">
   <img src="https://img.shields.io/badge/Статус-Бета-398563?style=flat-square" alt="Бета">
 </p>
@@ -26,12 +32,6 @@ Guardian — приложение для контроля сетевого по�
 - Блокировка сетевого доступа через службу Windows и WFP (проходит тестирование).
 
 ## Установка
-
-<p align="center">
-  <a href="https://github.com/ThicSeraphim/Guardian-Beta/releases/download/v0.1.0-beta.1/Guardian-Setup-v0.1.0-beta.1-x64.exe">
-    <img src="https://img.shields.io/badge/Скачать-Guardian%20для%20Windows-398563?style=for-the-badge&logo=windows" alt="Скачать Guardian для Windows">
-  </a>
-</p>
 
 **Windows 10 / 11 x64** · 4,57 МБ · Microsoft Edge WebView2 Runtime · требуется подтверждение UAC для установки службы. [Все файлы релиза и SHA256](https://github.com/ThicSeraphim/Guardian-Beta/releases/tag/v0.1.0-beta.1).
 
